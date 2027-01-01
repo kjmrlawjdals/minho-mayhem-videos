@@ -16,27 +16,52 @@ DA=$(dur_of shots/A.mp4); DB=$(dur_of shots/B.mp4); DC=$(dur_of shots/C.mp4)
 A_START=${A_START:-0}; A_END=${A_END:-$DA}
 B_START=${B_START:-0}; B_END=${B_END:-$DB}
 C_START=${C_START:-0}; C_END=${C_END:-$DC}
+A_SKIP_START=${A_SKIP_START:-}; A_SKIP_END=${A_SKIP_END:-}
 B_SKIP_START=${B_SKIP_START:-}; B_SKIP_END=${B_SKIP_END:-}
+B_SKIP2_START=${B_SKIP2_START:-}; B_SKIP2_END=${B_SKIP2_END:-}
 
 NORM="fps=30,scale=1080:1920:flags=lanczos,setsar=1,setpts=PTS-STARTPTS"
-if [ -n "$B_SKIP_START" ] && [ -n "$B_SKIP_END" ]; then
-  FC="[0:v]trim=start=$A_START:end=$A_END,$NORM[v0];
-[1:v]trim=start=$B_START:end=$B_SKIP_START,$NORM[v1a];
-[1:v]trim=start=$B_SKIP_END:end=$B_END,$NORM[v1b];
-[2:v]trim=start=$C_START:end=$C_END,$NORM[v2];
-[v0][v1a][v1b][v2]concat=n=4:v=1:a=0[vout]"
+FC=""; SEGS=""; NSEG=0
+if [ -n "$A_SKIP_START" ] && [ -n "$A_SKIP_END" ]; then
+  FC+="[0:v]trim=start=$A_START:end=$A_SKIP_START,$NORM[v0a];
+[0:v]trim=start=$A_SKIP_END:end=$A_END,$NORM[v0b];
+"
+  SEGS+="[v0a][v0b]"; NSEG=$((NSEG+2))
 else
-  FC="[0:v]trim=start=$A_START:end=$A_END,$NORM[v0];
-[1:v]trim=start=$B_START:end=$B_END,$NORM[v1];
-[2:v]trim=start=$C_START:end=$C_END,$NORM[v2];
-[v0][v1][v2]concat=n=3:v=1:a=0[vout]"
+  FC+="[0:v]trim=start=$A_START:end=$A_END,$NORM[v0];
+"
+  SEGS+="[v0]"; NSEG=$((NSEG+1))
 fi
+if [ -n "$B_SKIP_START" ] && [ -n "$B_SKIP_END" ] && [ -n "$B_SKIP2_START" ] && [ -n "$B_SKIP2_END" ]; then
+  FC+="[1:v]trim=start=$B_START:end=$B_SKIP_START,$NORM[v1a];
+[1:v]trim=start=$B_SKIP_END:end=$B_SKIP2_START,$NORM[v1b];
+[1:v]trim=start=$B_SKIP2_END:end=$B_END,$NORM[v1c];
+"
+  SEGS+="[v1a][v1b][v1c]"; NSEG=$((NSEG+3))
+elif [ -n "$B_SKIP_START" ] && [ -n "$B_SKIP_END" ]; then
+  FC+="[1:v]trim=start=$B_START:end=$B_SKIP_START,$NORM[v1a];
+[1:v]trim=start=$B_SKIP_END:end=$B_END,$NORM[v1b];
+"
+  SEGS+="[v1a][v1b]"; NSEG=$((NSEG+2))
+else
+  FC+="[1:v]trim=start=$B_START:end=$B_END,$NORM[v1];
+"
+  SEGS+="[v1]"; NSEG=$((NSEG+1))
+fi
+FC+="[2:v]trim=start=$C_START:end=$C_END,$NORM[v2];
+${SEGS}[v2]concat=n=$((NSEG+1)):v=1:a=0[vout]"
 
 ffmpeg -y -i shots/A.mp4 -i shots/B.mp4 -i shots/C.mp4 -filter_complex "$FC" -map "[vout]" -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p assets/ep27_video_only.mp4 -loglevel error
 
 DUR=$(dur_of assets/ep27_video_only.mp4)
-ADUR=$(python3 -c "print(round($A_END - $A_START, 3))")
-if [ -n "$B_SKIP_START" ] && [ -n "$B_SKIP_END" ]; then
+if [ -n "$A_SKIP_START" ] && [ -n "$A_SKIP_END" ]; then
+  ADUR=$(python3 -c "print(round(($A_SKIP_START - $A_START) + ($A_END - $A_SKIP_END), 3))")
+else
+  ADUR=$(python3 -c "print(round($A_END - $A_START, 3))")
+fi
+if [ -n "$B_SKIP_START" ] && [ -n "$B_SKIP_END" ] && [ -n "$B_SKIP2_START" ] && [ -n "$B_SKIP2_END" ]; then
+  BDUR=$(python3 -c "print(round(($B_SKIP_START - $B_START) + ($B_SKIP2_START - $B_SKIP_END) + ($B_END - $B_SKIP2_END), 3))")
+elif [ -n "$B_SKIP_START" ] && [ -n "$B_SKIP_END" ]; then
   BDUR=$(python3 -c "print(round(($B_SKIP_START - $B_START) + ($B_END - $B_SKIP_END), 3))")
 else
   BDUR=$(python3 -c "print(round($B_END - $B_START, 3))")
