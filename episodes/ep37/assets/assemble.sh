@@ -36,7 +36,14 @@ else
   CONCAT="$CONCAT[v1]"
   NSEG=$((NSEG+1))
 fi
-if [ -n "$C_SKIP_START" ] && [ -n "$C_SKIP_END" ]; then
+if [ -n "$C_SKIP_START" ] && [ -n "$C_SKIP_END" ] && [ -n "$C_SKIP2_START" ] && [ -n "$C_SKIP2_END" ]; then
+  FC="$FC
+[2:v]trim=start=$C_START:end=$C_SKIP_START,$NORM[v2a];
+[2:v]trim=start=$C_SKIP_END:end=$C_SKIP2_START,$NORM[v2b];
+[2:v]trim=start=$C_SKIP2_END:end=$C_END,$NORM[v2c];"
+  CONCAT="$CONCAT[v2a][v2b][v2c]"
+  NSEG=$((NSEG+3))
+elif [ -n "$C_SKIP_START" ] && [ -n "$C_SKIP_END" ]; then
   FC="$FC
 [2:v]trim=start=$C_START:end=$C_SKIP_START,$NORM[v2a];
 [2:v]trim=start=$C_SKIP_END:end=$C_END,$NORM[v2b];"
