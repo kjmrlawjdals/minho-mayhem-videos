@@ -1,6 +1,6 @@
 # EP6 업로드 패키지 — 별 스티커 대소동 (The Star Sticker Spree)
 
-- 파일: /workspace/minho-series/ep06/ep06_final.mp4 (1080×1920, 30fps, 25.10s, -13.9 LUFS) — 2026-12-12 19:37 KST 확정. ops/next_reel/ep06_final.mp4와 동일.
+- 파일: episodes/ep06/ep06_final.mp4 (1080×1920, 30fps, 25.10s, -13.9 LUFS) — 2026-12-12 19:37 KST 확정. ops/next_reel/ep06_final.mp4와 동일.
 - 설정: 아동용 아님(필수), AI/합성 콘텐츠 공개 '예', 예약 공개 2026-12-13 (일) 10:00 KST (서울)
 - 해시태그: #민호네난리법석 #별스티커 #육아일상 #3D애니메이션 #MinhoMayhem
 

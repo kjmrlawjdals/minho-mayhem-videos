@@ -1,0 +1,13 @@
+Cinematic stylized 3D animated comedy short, premium feature-film quality, vertical 9:16, no dialogue, no text, no subtitles. Soft rounded character design, big sparkling expressive eyes, glossy hair strands, warm subsurface skin, chunky textured ruby-red, golden-yellow, and emerald-green wool yarn balls, cozy sunlit Korean apartment living room. Dramatic warm golden-hour afternoon backlight from the tall left window, glowing rim light, volumetric sunbeams, floating dust motes, deep amber shadows, filmic contrast. Exaggerated animation with squash and stretch, smear frames on fast moves, snappy comedic timing.
+REFERENCE IMAGES (attach all): episodes/ep17/assets/A_start.jpg (Jiwon exact face/hair/cardigan), episodes/ep17/assets/C_start.jpg (Jiwon + Minho exact faces/outfits), refs/ep01_refs/minho_a.jpg (Minho extra lock).
+CHARACTERS (identical from start to end):
+- JIWON (mother): gentle warm Korean mother in her early 30s, warm brown wavy hair tied in a SINGLE LOW PONYTAIL, soft cream knit cardigan over muted blue-gray top, dark pants.
+- MINHO (4-year-old Korean boy): fluffy messy black hair, soft green t-shirt with tiny yellow star, dark navy shorts, red socks.
+- BORI: chubby Pembroke Welsh Corgi wearing a red bandana.
+- MOCHI: chubby white cat with a tiny silver collar bell, deadpan expression. 6 seconds. Warm heartwarming finale that loops cleanly.
+CAMERA LANGUAGE: starts from low kid-eye-level and rises smoothly upward as Jiwon scoops Minho into a warm hug, then smooth tilt down to a rolling red yarn ball on the sunlit floor.
+SHOT TIMELINE:
+[0.0-2.2s] Starting from the first frame: Jiwon admires the tiny lopsided yarn bracelet on her wrist, bursts into a warm laugh, and opens her arms.
+[2.2-4.6s] Camera rises smoothly from kid-eye-level as Jiwon scoops Minho up into a joyful warm hug, golden sunlight rim-lighting their hair and floating dust motes; Bori shakes off a loop of yarn happily and Mochi watches deadpan from the wicker basket.
+[4.6-6.0s] Smooth tilt down to the sunlit wooden floor: one bright red yarn ball rolls softly past the wicker basket and settles with a gentle thump, looping seamlessly back to the opening frame.
+Exactly one mother, one boy, one corgi, one white cat. No text anywhere.

@@ -1,5 +1,5 @@
 # EP19 업로드 패키지 — 엄마의 뜨개질 실타래, 민호의 비밀 거미줄 요새 (Mom's Yarn Basket — Minho's Cozy Yarn Fort) · 스토리 편
-- 파일: /workspace/minho-series/ep19/ep19_final.mp4 (25.63초, 1080x1920, 2026-12-27 제작 완료 — 콘택트 시트 contact_sheet.jpg 검수 통과)
+- 파일: episodes/ep19/ep19_final.mp4 (25.63초, 1080x1920, 2026-12-27 제작 완료 — 콘택트 시트 contact_sheet.jpg 검수 통과)
 - 설정: 인스타그램 릴스 단독 운영 (원본 비율, **AI 콘텐츠 라벨 ON**, 페이스북 교차 게시 OFF), 예정 슬롯 2026-12-29 (화) 10:00 KST
 
 ## 스토리 편 + 간결 3줄 한/영 캡션(해시태그 5개) + 2지선다 밸런스 고정 댓글(성장 실험)

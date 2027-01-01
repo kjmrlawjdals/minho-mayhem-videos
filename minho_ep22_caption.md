@@ -1,5 +1,5 @@
 # EP22 업로드 패키지 — 엄마가 개어 둔 이불, 민호의 거실 캠핑장 (Mom's Folded Blankets — Minho's Living-Room Camp) · 스토리 편
-- 파일: /workspace/minho-series/ep22/ep22_final.mp4 (제작 전, 조립 후 길이·콘택트 시트 검수 결과 기입)
+- 파일: episodes/ep22/ep22_final.mp4 (제작 전, 조립 후 길이·콘택트 시트 검수 결과 기입)
 - 설정: 인스타그램 릴스 단독 운영 (원본 비율, **AI 콘텐츠 라벨 ON**, 페이스북 교차 게시 OFF), 예정 슬롯 2027-01-01 (금) 10:00 KST
 
 ## 스토리 편 + 간결 3줄 한/영 캡션(해시태그 5개) + 2지선다 밸런스 고정 댓글

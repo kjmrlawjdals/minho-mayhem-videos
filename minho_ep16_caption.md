@@ -1,6 +1,6 @@
 # EP16 업로드 패키지 — 엄마가 쌓아 둔 휴지 피라미드 (Mom's Toilet-Paper Pyramid) · 25초 스토리 편 재제작
 
-- 파일: /workspace/minho-series/ep16/ep16_final.mp4 (1080×1920, 30fps, yuv420p, **26.10s**, AAC 48kHz mono, -14.5 LUFS, 피크 -1.2 dBFS) — 재제작 조립 2026-12-23 (수) 오전 KST, **예비(미게시)**
+- 파일: episodes/ep16/ep16_final.mp4 (1080×1920, 30fps, yuv420p, **26.10s**, AAC 48kHz mono, -14.5 LUFS, 피크 -1.2 dBFS) — 재제작 조립 2026-12-23 (수) 오전 KST, **예비(미게시)**
 - 이전 11.43초 팝콘 편: ep16/archive_short/ 에 보관 (교체됨)
 - 설정: **아동용 아님**(필수), AI/합성 콘텐츠 공개 **'예'**, 예약 공개 미정(EP15 다음 슬롯, 10:00 KST), 재생목록 없음
 - 해시태그: #민호네난리법석 #육아일상 #3D애니메이션 #MinhoMayhem #휴지

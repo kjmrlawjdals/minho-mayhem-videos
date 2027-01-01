@@ -1,5 +1,5 @@
 # EP21 업로드 패키지 — 엄마의 새해 파티 준비, 민호의 색종이 카운트다운 (Mom's New Year Party — Minho's Confetti Countdown) · 스토리 편
-- 파일: /workspace/minho-series/ep21/ep21_final.mp4 (제작 전, 조립 후 길이·콘택트 시트 검수 결과 기입)
+- 파일: episodes/ep21/ep21_final.mp4 (제작 전, 조립 후 길이·콘택트 시트 검수 결과 기입)
 - 설정: 인스타그램 릴스 단독 운영 (원본 비율, **AI 콘텐츠 라벨 ON**, 페이스북 교차 게시 OFF), 예정 슬롯 2026-12-31 (목) 10:00 KST
 
 ## 스토리 편 + 간결 3줄 한/영 캡션(해시태그 5개) + 2지선다 밸런스 고정 댓글

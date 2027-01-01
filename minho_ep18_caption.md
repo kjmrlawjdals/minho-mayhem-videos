@@ -1,5 +1,5 @@
 # EP18 업로드 패키지 — 엄마가 포장해 둔 선물, 민호의 선물 공장 (Mom's Wrapped Gifts — Minho's Gift Factory) · 스토리 편
-- 파일: /workspace/minho-series/ep18/ep18_final.mp4 (1080×1920, 30fps, yuv420p, ~22.6s, AAC 48kHz mono, -14 LUFS) — 조립·검수 완료 2026-12-26 (토) 저녁 KST, **예비(미게시)**
+- 파일: episodes/ep18/ep18_final.mp4 (1080×1920, 30fps, yuv420p, ~22.6s, AAC 48kHz mono, -14 LUFS) — 조립·검수 완료 2026-12-26 (토) 저녁 KST, **예비(미게시)**
 - 설정: 인스타그램 릴스 단독 운영 (원본 비율, **AI 콘텐츠 라벨 ON**, 페이스북 교차 게시 OFF), 예정 슬롯 2026-12-28 (월) 10:00 KST
 
 ## 스토리 편 + 간결 3줄 한/영 캡션(해시태그 5개) + 번호 선택형 공감 고정 댓글

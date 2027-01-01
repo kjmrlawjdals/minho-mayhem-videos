@@ -1,0 +1,14 @@
+Cinematic stylized 3D animated comedy short, premium feature-film quality, vertical 9:16, no dialogue, no text, no subtitles. Soft rounded character design, big sparkling expressive eyes, glossy hair strands, warm subsurface skin, chunky textured ruby-red, golden-yellow, and emerald-green wool yarn balls, cozy sunlit Korean apartment living room. Dramatic warm golden-hour afternoon backlight from the tall left window, glowing rim light, volumetric sunbeams, floating dust motes, deep amber shadows, filmic contrast. Exaggerated animation with squash and stretch, smear frames on fast moves, snappy comedic timing.
+REFERENCE IMAGES (attach all): episodes/ep17/assets/A_start.jpg (Jiwon exact face/hair/cardigan), episodes/ep17/assets/C_start.jpg (Jiwon + Minho exact faces/outfits), refs/ep01_refs/minho_a.jpg (Minho extra lock).
+CHARACTERS (identical from start to end):
+- JIWON (mother): gentle warm Korean mother in her early 30s, warm brown wavy hair tied in a SINGLE LOW PONYTAIL, soft cream knit cardigan over muted blue-gray top, dark pants.
+- MINHO (4-year-old Korean boy): fluffy messy black hair, soft green t-shirt with tiny yellow star, dark navy shorts, red socks.
+- BORI: chubby Pembroke Welsh Corgi wearing a red bandana.
+- MOCHI: chubby white cat with a tiny silver collar bell, deadpan expression. 10 seconds.
+CAMERA LANGUAGE: intimate low push-in on the rolling red yarn ball, snappy whip-pan to Minho popping up behind the sofa, fast energetic tracking shot weaving around furniture, low kid-eye-level hero shot.
+SHOT TIMELINE:
+[0.0-1.5s] Starting from the first frame: Jiwon steps toward the arched doorway as a bright red chunky yarn ball drops with a soft thump and rolls across the sunlit floor right to the sofa.
+[1.5-4.5s] Snappy whip-pan: Minho pops up behind the sofa with sparkling eyes, grabs chunky red, yellow, and green yarn balls, and zooms around chairs, sofa, and coffee table with exaggerated squash-and-stretch, stringing colorful yarn lines everywhere like a cozy laser maze.
+[4.5-7.5s] Escalation: the whole living room becomes a vibrant crisscrossing yarn web; Minho happily circles Bori, wrapping the chubby corgi into a hilariously cozy colorful yarn cocoon while Bori sits completely deadpan and blinks once.
+[7.5-10.0s] Low kid-eye-level tracking shot: Minho raises both arms triumphantly inside his yarn fort; in the right background, Mochi the white cat peeks deadpan out from inside the wicker yarn basket, tiny silver bell glinting.
+Exactly one mother, one boy, one corgi, one white cat. No text anywhere.

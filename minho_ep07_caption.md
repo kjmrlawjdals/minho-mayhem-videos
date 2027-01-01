@@ -1,6 +1,6 @@
 # EP7 업로드 패키지 — 박스 기차 출발합니다 (The Cardboard Box Train)
 
-- 파일(생성·조립 후): /workspace/minho-series/ep07/ep07_final.mp4 (1080×1920, 30fps, 24.87s, -13.8 LUFS) — 조립 완료 2026-12-14, ops/next_reel/에도 복사됨
+- 파일(생성·조립 후): episodes/ep07/ep07_final.mp4 (1080×1920, 30fps, 24.87s, -13.8 LUFS) — 조립 완료 2026-12-14, ops/next_reel/에도 복사됨
 - 설정: **아동용 아님**(필수), AI/합성 콘텐츠 공개 **'예'**, 예약 공개 **2026-12-15 (화) 10:00 KST (서울)**, 재생목록 없음
 - 해시태그: #민호네난리법석 #박스기차 #육아일상 #3D애니메이션 #MinhoMayhem
 
