@@ -2,7 +2,7 @@
 
 ## 고정 규칙 (요약)
 - 유튜브 @MinhoMayhem: 항상 '아동용 아님', AI 공개 '예'. 같은 구글 계정의 '시바우라'(@SHIBAURA_KOREA) 채널은 절대 건드리지 않음.
-- 인스타 minho.mayhem.toons: 정민 님 윈도우 PC((삭제됨)) Chrome(9222)로만 운영, 릴스는 항상 AI 라벨 ON.
+- 인스타 minho.mayhem.toons: 정민 님 윈도우 PC(824feac0-…) Chrome(9222)로만 운영, 릴스는 항상 AI 라벨 ON.
 - 신작: 월·목 / 셀프리뷰: 일요일. 샷당 리롤 최대 1회.
 - 유튜브 공개 페이지는 서버 fetch로 통계가 안 잡힘 → 박스 브라우저로 YouTube Studio 확인(구글 로그인 유지됨).
 
@@ -23,7 +23,7 @@
 - 퀄리티: quality_standard 4-1 강한 역광 문구로 시작 프레임을 먼저 확정하니 영상 7개 모두 첫 시도에 사용 가능. 단 5초 클립 후반에 상태가 무너지는 경우(s3) 있음 → 핵심 동작은 클립 앞 2.5초에 몰기.
 - 확인할 지표: EP1 대비 평균 조회율/리워치, 모찌 언급 댓글 여부.
 - 2026-12-10 (목) ~10:55 KST — EP2 릴스 인스타 게시 완료: https://www.instagram.com/minho.mayhem.toons/reel/DgwBGazgnH9/ (원본 비율, AI 라벨 ON('AI 콘텐츠' 표시 확인), 페이스북 공유 OFF). YT: https://youtube.com/shorts/iYOAYzu23EI. 메모: 프로필의 '+ 아이콘'은 하이라이트 생성이라 쓰지 말고 왼쪽 사이드바 '만들기'(36,617) 사용. 캡션 마지막 '#릴스' 입력 시 해시태그 자동완성 '#릴스추천'이 붙으니 입력 후 확인·백스페이스로 정리할 것.
-- 2026-12-10 13:4x: EP3 script draft shared with 정민 → episodes/ep03/script_draft.md (use it for tonight's EP3 unless 정민 asks for changes; produce with the long continuous-generation method).
+- 2026-12-10 13:4x: EP3 script draft shared with 정민 → /workspace/minho-series/ep03/script_draft.md (use it for tonight's EP3 unless 정민 asks for changes; produce with the long continuous-generation method).
 - 2026-12-10 13:47: EP3 is being produced NOW from ep03/script_final.md (정민's own script) and will be scheduled on YouTube for 2026-12-11 10:00 KST with next_reel package for 12-11. Tonight's 19:00 run must NOT make another episode for 12-11; if next_reel already holds an unposted package for the next day, skip production that run.
 ### 2026-12-10 (목) 14:00 KST — EP3 '부엌에 눈이 왔다' 제작 (정민 님 직접 대본)
 - 방법 비교: 긴 연속 생성(A 13s + B 14s, 시작 이미지 + 레퍼런스 4~5장) vs EP2 스티치(4~5s 클립 7개). 긴 생성은 영상 4개(리롤 2)로 끝나 생성 수가 적고, 블록 안의 비트 전환·카메라 이동이 자연스러워 레퍼런스 리듬에 더 가까움. 대신 한 프롬프트에 비트가 많아 지시 위반(봉지 글자, 엄마 눈사람 변신, B에서 보리 밀가루 사라짐)이 블록 단위로 터지고 부분 수정이 불가 → 리롤이 통째로 필요. 다음엔 위험 비트(변신·색 변화)를 프롬프트에 'does not change shape/stays white' 식으로 미리 못 박고, 블록 경계에 상태(보리 하얀색)를 시작 이미지로 넘길 것.
@@ -50,7 +50,7 @@
 - 메모: 표본이 아직 너무 작음(총 조회 5). 재생목록 '민호네 난리법석' 만들기 후보(일요일 리뷰에서 결정).
 
 ### 2026-12-10 (목) 23:18 KST — 인스타 팔로워 관리 1회차 (정민 님 '팔로워 관리도 해', '컴터 켜져잇어')
-- 접속: PC (삭제됨) (에스에이원) 디버그 Chrome 9222, minho-insta 프로필. 매 동작 전 사이드바 프로필 = minho.mayhem.toons 확인 (ACCOUNT_OK True). 다른 계정·설정 건드리지 않음.
+- 접속: PC 824feac0 (에스에이원) 디버그 Chrome 9222, minho-insta 프로필. 매 동작 전 사이드바 프로필 = minho.mayhem.toons 확인 (ACCOUNT_OK True). 다른 계정·설정 건드리지 않음.
 - IG 통계 (시작·종료 동일): 게시물 3, 팔로워 18, 팔로우 0 → 5.
   - EP3 (DgwXj9Gg_Xk): 조회 196, 좋아요 0, 댓글 0
   - EP2 (DgwBGazgnH9): 조회 193, 좋아요 0, 댓글 0
@@ -71,7 +71,7 @@
 - 2026-12-11 (금) ~10:14 KST — EP4 '쿠션 성을 지었다' 릴스 인스타 게시 완료: https://www.instagram.com/minho.mayhem.toons/reel/DgyhhfkA21q/ (원본 비율, AI 라벨 ON('AI 콘텐츠' 표시 확인), 페이스북 공유 OFF, 콘텐츠 예약 OFF). 캡션 caption.txt와 정확히 일치(자동완성 끼어듦 없음, insert_text 방식). YT: https://youtube.com/shorts/_EnFOcOwA7k. 프로필 게시물 4. 메모: PC의 'python'은 WindowsApps 스텁이라 playwright 없음 → 'py -3.13'으로 실행.
 
 ### 2026-12-11 (금) 10:18~10:33 KST — 인스타 팔로워 관리 2회차 (EP4 게시 직후)
-- 접속: PC (삭제됨) (에스에이원) 디버그 Chrome 9222, minho-insta 프로필. 매 동작 전 사이드바 프로필 = minho.mayhem.toons 확인 (ACCOUNT_OK True 전부). 다른 계정·설정 건드리지 않음. 실행은 'py -3.13' (run_k.py → fc_act.py, 동작 사이 8~18초 랜덤 대기).
+- 접속: PC 824feac0 (에스에이원) 디버그 Chrome 9222, minho-insta 프로필. 매 동작 전 사이드바 프로필 = minho.mayhem.toons 확인 (ACCOUNT_OK True 전부). 다른 계정·설정 건드리지 않음. 실행은 'py -3.13' (run_k.py → fc_act.py, 동작 사이 8~18초 랜덤 대기).
 - IG 통계: 게시물 3 → 4, 팔로워 18 → 18 (새 팔로워 0, 목록 어제와 동일), 팔로우 5 → 8.
   - EP4 (DgyhhfkA21q): 게시 직후, 좋아요·댓글 0 / EP3·EP2: 좋아요 0, 댓글 0 / EP1: 좋아요 1, 댓글 0
 - 댓글 답글: 0 (네 릴스 모두 '아직 댓글이 없습니다'). 알림: taetae__pa.pa·3wol_bubu가 어제 내 댓글에 좋아요, 3wol_bubu가 답글 "😂😂너무 웃겨요" (상대 게시물 안, 별도 대응 안 함).
@@ -657,7 +657,7 @@
   - `A_start.jpg` + `C_start.jpg`를 이미지·영상 생성 모두에 레퍼런스로 고정해 `B_start_v2.jpg` → `shots/B.mp4` 재촬영(리롤 1회), `ep17_final.mp4`(26.10초, -14.0 LUFS) 재조립 및 콘택트 시트 0~25초 전체 얼굴 일관성 통과!
   - `ops/next_reel/`에 `ep17_final.mp4`, `caption.txt`, `ready.json`(`publish_date: "2026-12-27"`, `posted: false`) 준비 완료 + Windows PC `C:\Users\kjmrl\minho-insta\ep17_final.mp4`(26MB) 복사 완료 + GitHub 릴리스 `minho_ep17.mp4` 덮어쓰기(`--clobber`) 완료.
 - **EP18 예비 완료** — 「엄마가 포장해 둔 선물, 민호의 선물 공장 (Mom's Wrapped Gifts — Minho's Gift Factory)」:
-  - `episodes/ep18/ep18_final.mp4` (1080×1920, 30fps, 22.53초, AAC 48kHz mono, -14 LUFS).
+  - `/workspace/minho-series/ep18/ep18_final.mp4` (1080×1920, 30fps, 22.53초, AAC 48kHz mono, -14 LUFS).
   - 모든 컷(A/B/C) 시작 이미지+영상에 기준 캐릭터 레퍼런스 고정, Shot B 앞쪽(0~3.20초) 및 끝쪽 디졸브(9.25~9.60초) 깔끔하게 트리밍 → 0~22초 전체 콘택트 시트에서 엄마·민호·보리·모찌 얼굴·의상 일관성 100% 통과(리롤 0회).
   - 모찌: 선반 위(7~8초, 17~18초, 22초, 은방울 '팅' 7.4초) / 루프 소리: 빨간 선물 상자 '툭'(0.15초 ↔ 22.31초).
   - GitHub 공유 완료: `minho_ep18.mp4` 릴리스 업로드 + `minho_ep18_caption.md` 커밋·푸시(`415aa28`).
@@ -956,3 +956,73 @@
 - EP24: 같은 유형 컷 제거, B_END=7.2 재조립 → 24.27초. 원본 ep24_final_v1_before_agefix.mp4 보관.
 - EP25: 검수 결과 큰 문제 없어 유지.
 - GitHub 릴리스의 minho_ep23/24.mp4는 아직 수정 전 버전.
+
+## 2027-01-01 (금) 16:10 KST — EP23~25 인스타그램 예약 게시
+- 정민 님 요청: "계속 예약계시 해놔 만든거". 인스타그램 웹 릴스 작성 화면의 '콘텐츠 예약' 토글로 예약함 (Meta Business Suite 사용 안 함).
+- EP23 → 2027년 1월 2일 (토) 오전 10:00, EP24 → 2027년 1월 3일 (일) 오전 10:00, EP25 → 2027년 1월 4일 (월) 오전 10:00. 예약된 콘텐츠 달력(instagram.com/scheduled_content/)에서 확인.
+- 설정: 원본 비율, AI 레이블 ON, 콘텐츠 예약 ON. 웹 화면에는 페이스북 공유 항목이 표시되지 않음. 캡션은 각 upload_package.md의 인스타 캡션 그대로.
+- 프로필 확인: 게시물 23, 맨 위 릴스는 EP22(DhollJvgqoY) 그대로 — 즉시 게시된 것 없음.
+- 고정 댓글은 예약 상태에서 달 수 없음. 각 편이 공개된 뒤 reserve_queue.json의 pinned_comment를 달고 고정할 것.
+- reserve_queue.json EP23~25 status=scheduled, scheduled_at 기록. next_reel/ready.json(EP22 posted)에 scheduled_on_instagram [23,24,25] 추가.
+- 주의: 아침 10:00 루틴과 저녁 준비 루틴은 EP23~25를 직접 게시하거나 next_reel에 posted=false로 넣지 말 것.
+- 시간대: PC 브라우저 시간대 UTC+9, 예약 기본값이 현재 시각 +20분(오후)으로 표시되어 KST 기준으로 판단.
+
+## 2027-01-01 (금) 저녁 루틴
+- **시각**: 19:21~19:41 KST 내외. PC Chrome 9222, minho.mayhem.toons 계정 확인. 새 탭만 열고 닫음. 기존 탭 유지. 해제되지 않은 인스타 중단 공지 없음.
+- **프로필**: 게시물 23(아침과 동일), 팔로워 37(아침 36 → +1), 팔로우 83 → 88. 신규 팔로워 @shusmitaroy67(맞팔로우함).
+- **EP18~22 (19:40 KST 전후, 괄호는 아침 대비)**: EP22 조회 307 (+305), 좋아요 4, 댓글 1 / EP21 1,310 (+10), 좋아요 7, 댓글 1 / EP20 143 (0), 좋아요 0, 댓글 1 / EP19 1,434 (0), 좋아요 11, 댓글 1 / EP18 218 (0), 좋아요 2, 댓글 2. 외부 댓글은 EP18의 기존 댓글 1개뿐.
+- **EP22**: https://www.instagram.com/minho.mayhem.toons/reel/DhollJvgqoY/ 게시 약 9시간 30분 후 조회 307, 좋아요 4, 댓글 1(우리 고정 댓글만). 19:21에는 조회 267.
+- **진단**: EP22는 비슷한 시점의 EP20(133)보다는 두 배 이상 높지만 EP21(1,217)의 약 4분의 1로, 더 큰 노출 단계로 확산되지 않음. 반면 좋아요율은 1.30%로 영상을 본 사람들의 반응은 상대적으로 좋음. EP22 중간 장면의 민호 나이 불일치가 있었으나 조회 저조와의 관계는 확인할 수 없음. 이전 편은 거의 정체. 신규 팔로워는 개인 계정 1곳으로, 어떤 영상이나 소통을 통해 유입됐는지는 확인되지 않음. 다른 계정에 남긴 우리 댓글에는 하루 동안 좋아요가 많이 붙었음.
+- **댓글·답글(게시 확인 6, 한도 6)**:
+  - 알림 답글 @taetae__pa.pa https://www.instagram.com/p/Dg7p3zEhp28/ : `@taetae__pa.pa 다음 편도 기대하며 기다릴게요`
+  - 알림 답글 @our.four.seasons.toon https://www.instagram.com/p/DgzJxGuBYOc/ : `@our.four.seasons.toon 아이에게는 엘리베이터 기다리는 시간이 양말 신는 시간인가 봐요`
+  - 알림 답글 @mom.vs.teen2 https://www.instagram.com/p/DhcrbTbzNdA/ : `@mom.vs.teen2 맞아요 직접 해 보면 엄마의 하루가 얼마나 바쁜지 알 것 같아요`
+  - @ai3d.storybox https://www.instagram.com/p/DhpXll4hFyY/ : `떡국 위에 만두와 갈비를 탑처럼 쌓아 주는 모습이 웃기네요`
+  - @sugar20815 https://www.instagram.com/p/Dho1Y5yx-v7/ : `오늘 당근이 두 개나 나왔다며 진지하게 말하는 표정이 귀엽네요`
+  - @mom.vs.teen2 https://www.instagram.com/p/DhnP_XFz1SA/ : `사진을 싫어하던 아들이 엄마 사진을 몰래 찍어 둔 게 뭉클하네요`
+- **우리 릴스 댓글·알림 답글**: EP18~22에 새 외부 댓글 없음. @ai3d.storybox가 아침 답글에 남긴 "감사합니다"는 대화를 마치는 인사라 추가 답글을 달지 않음. @hi_mandong의 "DM 확인해주세요"에는 답하지 않았고 DM도 열지 않음. @dagayago Dhh5S9IyJeX, EP18 @byeonseonghwan20, @arin_onduty 이전 실패 건 재시도 없음. 오늘 아침 댓글을 단 게시물에는 받은 답글에 대한 답변만 달고 새 댓글은 달지 않음.
+- **좋아요 10**: @ai3d.storybox https://www.instagram.com/p/DhpXll4hFyY/, @sugar20815 https://www.instagram.com/p/Dho1Y5yx-v7/, @mom.vs.teen2 https://www.instagram.com/p/DhnP_XFz1SA/, @line_ildang https://www.instagram.com/p/DhotnAsI8hT/, @keyring_godori https://www.instagram.com/p/Dhnf6CqpVQO/, @daily.__.ramjui https://www.instagram.com/p/DhnHtpTCq-N/, @89_d1 https://www.instagram.com/p/Dhl6tu2vjDk/, @dagayago https://www.instagram.com/p/DhoXM7JvOkZ/, @hoya_house_kr https://www.instagram.com/p/DhnPJEkpMNb/, @scenelog26 https://www.instagram.com/p/DhpGwGSzRDk/. 모두 좋아요 상태 재확인.
+- **팔로우 5**: 맞팔로우 1 — @shusmitaroy67. 피어 4 — @sugar20815, @89_d1, @dagayago, @dadan_comic. 모두 팔로잉 재확인. 언팔로우 0. 행동 사이 15초 이상 랜덤 대기.
+- **경고·차단**: 없음. 로그인·인증·챌린지 화면 없음. 댓글·좋아요·팔로우 실패 없음.
+- **스터디 요약**: 익숙한 갈등에서 따뜻한 반전으로 가는 전개 / 첫 1초의 등장과 과장되게 쌓이는 소품 / 아이의 진지한 인터뷰와 역할 놀이. 자세한 내용은 genre_analysis.md.
+- **성장 실험**: 2지선다 고정 댓글 누적 외부 답변은 EP18 1개(2번 선택), EP19 0, EP20 0, EP21 0, EP22 0으로 5편 합계 1개. EP22 좋아요율 4/307=1.30%, EP21 7/1,310=0.53%, EP20 0/143=0%, EP19 11/1,434=0.77%, EP18 2/218=0.92%. EP22의 좋아요율은 목표 범위(0.8~1.5%+)에 들지만 조회 3,000+와 편당 외부 댓글 3건+에는 못 미쳐 댓글 유도 효과는 여전히 확인되지 않음. 2027-01-03 주간 분석에서 질문에 따라 점수나 승자를 고르는 형식으로 바꿀지 재검토.
+- **예약 확인**: instagram.com/scheduled_content/ 읽기 전용 확인. EP23~EP40 총 18편이 2027-01-02~01-19 매일 10:00 KST에 순서대로 예약됨. 각 날짜와 캡션 첫 줄 일치, 중복·누락 없음. 01-20 이후 01-30까지도 추가 예약 없음. 예약 변경·게시 동작 없음. 신규 제작 생략.
+
+## 2027-01-02 (토) 아침 루틴
+- EP23 '엄마의 케이크 토핑, 민호의 생크림 미용실': 2027-01-02 10:00 KST 예약 게시로 공개된 것을 10:06 KST에 확인. https://www.instagram.com/minho.mayhem.toons/reel/DhrJbe6hFkV/ / 고정 댓글: "테이블이 생크림 천지가 됐을 때, 당신이라면? 1. 일단 사진부터 찍기 2. 같이 꾸미기" (새로고침 후 '고정됨' 아이콘 확인). 직접 업로드·게시 없음.
+- **시각**: 10:06~10:28 KST. PC Chrome 9222, minho.mayhem.toons 계정 확인. 새 탭만 열고 닫음.
+- **프로필**: 게시물 24, 팔로워 40 → 40. 어제 저녁(37) 이후 신규 팔로워 3명: @dagayago(기존 팔로우), @ren.lab.daily, @kati_maroc_. @ren.lab.daily는 관련 없는 AI 금융 정보 계정, @kati_maroc_는 게시물 0·소개 없음·팔로워 34/팔로우 412로 맞팔로우하지 않음. 팔로우 표시 수 88 → 91이나 이번 실행의 팔로우는 2건이며 차이는 원인 미확인.
+- **EP23**: 10:28 KST 조회 60, 좋아요 1, 댓글 1(우리 고정 댓글). EP18~23에 새 외부 댓글 없음. EP18 @byeonseonghwan20의 기존 댓글은 이전 3회 답글 실패로 재시도하지 않음.
+- **알림**: 다른 계정에 남긴 댓글 여러 개에 좋아요가 붙음. @mom.vs.teen2가 어젯밤 남긴 새 답글 2건에 답함. 나머지 알림 답글은 이전 실행에서 처리했거나 마무리 인사였음.
+- **댓글·답글 8**:
+  - 답글 @mom.vs.teen2 https://www.instagram.com/p/DhcrbTbzNdA/ : `@mom.vs.teen2 엄마의 하루를 조금만 나눠 맡아도 서로 이해하는 마음이 커지겠어요`
+  - 답글 @mom.vs.teen2 https://www.instagram.com/p/DhnP_XFz1SA/ : `@mom.vs.teen2 엄마가 웃는 얼굴을 몰래 남겼다는 게 정말 다정하네요`
+  - @line_ildang https://www.instagram.com/p/DhkUHp4oU9u/ : `다 치웠다면서 위는 보지 말라고 하니 더 궁금해지네요`
+  - @keyring_godori https://www.instagram.com/p/Debb_JQJBkQ/ : `머리 위에 핸드크림을 이고 있는 고도리가 너무 귀엽네요`
+  - @dalbong_otter https://www.instagram.com/p/DgKC93qzkHj/ : `누우면 코에 자물쇠가 잠기는 모습이 너무 공감되네요`
+  - @dallae.tv https://www.instagram.com/p/DhpoMaaiDEb/ : `안 와도 된다던 할머니가 꼭 안아 주는 장면에 뭉클하네요`
+  - @park.gwanjang https://www.instagram.com/p/Dhpv7-ENNJd/ : `바쁘면 안 와도 된다면서 밥상은 가득 차려 두셨네요`
+  - @hungry_mungchi https://www.instagram.com/p/DheMjteuHjV/ : `꿀떡을 두 손으로 꼭 쥐고 먹는 모습이 귀엽네요`
+- **좋아요 12**: @keyring_godori https://www.instagram.com/p/Debb_JQJBkQ/, @dalbong_otter https://www.instagram.com/p/DgKC93qzkHj/, @dallae.tv https://www.instagram.com/p/DhpoMaaiDEb/, @park.gwanjang https://www.instagram.com/p/Dhpv7-ENNJd/, @dalbong_otter https://www.instagram.com/p/Dhcl4nMNp0q/, @donglebly_toon https://www.instagram.com/p/DhmJJ2XBtmD/, @dallae.tv https://www.instagram.com/p/Dhpmn-LCcYr/, @park.gwanjang https://www.instagram.com/p/Dhc4UO_NanD/, @pony_s2_family https://www.instagram.com/p/Dho4DKYt5be/, @dadan_comic https://www.instagram.com/p/DhmwxEiJEmu/, @89_d1 https://www.instagram.com/p/DhoO271hmvS/, @magazine.dudu https://www.instagram.com/p/DhrDNKiB0Zk/. 이미 좋아요를 누른 @line_ildang, @hungry_mungchi 게시물 2개는 추가하지 않음.
+- **팔로우 2**: @dallae.tv, @park.gwanjang (신규 피어). 언팔로우 0. 행동 사이 랜덤 대기.
+- **검증**: 최종 새로고침 후 댓글·답글 8개가 각각 1번씩 표시되고, 좋아요 12개와 팔로우 2개, EP23 고정됨 아이콘 모두 확인.
+- **릴스 스터디 요약**: 코에 자물쇠를 붙여 감각을 시각화하고 반복하는 짧은 개그 / 사고를 당한 캐릭터 시점과 마지막 얼굴 클로즈업. 자세한 내용은 genre_analysis.md.
+- **조회수 실험**: EP23 공개 약 7분 후 2지선다 고정 댓글 작성. 관련 인기 릴스에 구체적인 댓글을 남겨 유입 시도. 효과는 아직 판단하지 않음.
+- **경고·차단**: 없음. 로그인·인증·챌린지 화면 없음. 댓글·좋아요·팔로우 실패 없음.
+
+
+---
+
+## 2027-01-02 (토) 16:05 KST — EP24~EP40 오프닝 훅 질문 자막 + 엔딩 클로즈업 줌 일괄 재편집·재예약 (Hook v2 실험)
+
+### 변경 이유 및 가설
+- **기존 베이스라인 (훅 없음)**: EP18(218회), EP19(1,434회), EP20(143회), EP21(1,310회), EP22(~307회 1일차), EP23(1/2 10:00 공개, 훅 없는 마지막 대조군).
+- 무대사 3D 가족 소동 릴스 특성상 첫 1~2초 이탈(스크롤 통과)을 줄이고 완주율·재시청률을 높이기 위해 **AI 영상 재생성 없이 편집만으로** 두 가지 장치를 EP24~EP40(17편) 전체에 적용함.
+  1. **오프닝 훅 질문 자막 (0.0~2.05초)**: 편마다 다른 짧은 한국어 질문형 훅(1~2줄, 줄당 ~14자 이내, 이모지 없음, 굵은 흰 글씨 + 두꺼운 검은 외곽선 `GothicA1-Black.ttf`, 릴스 상단 안전영역 `y≈20~21%`, 1.75→2.05초 부드러운 페이드아웃).
+  2. **엔딩 클로즈업 줌 (마지막 2.0~2.8초)**: 각 편의 가장 웃긴/귀여운 결말 포인트(보리 변신·민호 표정·모찌 숨은 포인트 등) 중심으로 Lanczos 업스케일 + 코사인 이징 `1.0 → 1.18~1.45x` 펀치인 줌.
+- 원본 오디오는 무손실 복사(`-c:a copy`), 원본 v1 영상은 `epNN/epNN_final_v1_nohook.mp4` 로 보존, 콘택트 시트(`contact_sheet.jpg`) 및 6프레임 QA 스트립 재생성·전수 검수 완료.
+
+### 재예약 및 검증 결과
+- EP24(1/3)~EP40(1/19) 총 17편 모두 기존 예약 삭제 → 날짜 공백 확인 → Hook v2 영상으로 재예약(원본 비율, 기존 캡션 유지, AI 레이블 ON, 콘텐츠 예약 ON, 매일 오전 10:00 KST) 완료.
+- 캘린더 3주치(1/3~1/9 7편, 1/10~1/16 7편, 1/17~1/19 3편) 전 날짜 1편씩 10:00 예약 확인, 프로필 게시물 수 24개 유지(EP23 `DhrJbe6hFkV` 최상단 그대로, 즉시 게시 사고 0건).
+- **측정 계획**: EP24(1/3) 공개분부터 24시간·72시간 조회수/좋아요/완주 반응을 EP18~EP23 베이스라인과 비교해 1/10(일) 주간 심층 분석에서 효과 판정.
