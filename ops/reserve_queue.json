@@ -61,7 +61,7 @@
     {
       "episode": 23,
       "publish_date": "2027-01-02",
-      "status": "ready",
+      "status": "posted",
       "title": "엄마의 케이크 토핑, 민호의 생크림 미용실 (Mom's Cake Topping — Minho's Whipped-Cream Salon)",
       "folder": "episodes/ep23",
       "video": "episodes/ep23/ep23_final.mp4",
@@ -71,7 +71,9 @@
       "face_checked": true,
       "github_uploaded": true,
       "contact_sheet": "episodes/ep23/contact_sheet.jpg",
-      "age_fix": "2027-01-01 Shot B 끝 민호 리액션 컷(아기처럼 보임) 제거, B_END=7.1 재조립 → 24.2초. 수정 전 원본은 로컬 ep23_final_v1_before_agefix.mp4"
+      "age_fix": "2027-01-01 Shot B 끝 민호 리액션 컷(아기처럼 보임) 제거, B_END=7.1 재조립 → 24.2초. 수정 전 원본은 로컬 ep23_final_v1_before_agefix.mp4",
+      "posted_at_kst": "2027-01-02T10:00:05+09:00",
+      "instagram_url": "https://www.instagram.com/minho.mayhem.toons/reel/DhrJbe6hFkV/"
     },
     {
       "episode": 24,
@@ -104,8 +106,8 @@
       "age_fix": "2027-01-01 나이·체형 검수 결과 큰 문제 없어 유지"
     }
   ],
-  "updated_at_kst": "2027-01-01 15:45 KST (GitHub 인계 정리: EP23·EP24 나이 수정본 반영)",
-  "ready_count": 3,
+  "updated_at_kst": "2027-01-02 10:42 KST (EP23 게시 및 고정 댓글 확인)",
+  "ready_count": 2,
   "target_count": 7,
-  "next_episode": 23
+  "next_episode": 24
 }
