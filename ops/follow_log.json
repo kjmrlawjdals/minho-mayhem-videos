@@ -1,0 +1,16 @@
+{
+  "note": "Every follow/unfollow by the evening routine. Earlier follows (before 2027-01-02) are in docs/insights.md only.",
+  "follows": [
+    {
+      "handle": "dallae.tv",
+      "date": "2027-01-02",
+      "source": "morning peer follow (from insights.md)"
+    },
+    {
+      "handle": "park.gwanjang",
+      "date": "2027-01-02",
+      "source": "morning peer follow (from insights.md)"
+    }
+  ],
+  "unfollows": []
+}
